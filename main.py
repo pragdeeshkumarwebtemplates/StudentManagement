@@ -9,7 +9,8 @@ while True:
     print("2. Display Students")
     print("3. Search Student")
     print("4. Delete Student")
-    print("5. Exit")
+    print("5. Update Student")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -32,8 +33,15 @@ while True:
     	student.delete_student(name)
 
     elif choice == "5":
-        print("Exiting Student Management System.")
-        break
-        
+    	name = input("Enter student name to update: ")
+    	age = int(input("Enter new age: "))
+    	department = input("Enter new department: ")
+
+    	student.update_student(name, age, department)
+
+    elif choice == "6":
+    	print("Exiting Student Management System.")
+    	break
+    	
     else:
         print("Invalid choice!")
