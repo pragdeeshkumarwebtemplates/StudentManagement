@@ -2,6 +2,8 @@ import student
 
 while True:
 
+    print("Welcome to Student Management System") 
+
     print("\n===== Student Management System =====")
     print("1. Add Student")
     print("2. Display Students")
